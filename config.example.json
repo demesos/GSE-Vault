@@ -1,0 +1,11 @@
+{
+    "site_name": "GSE Vault",
+    "base_path": "/gse-vault",
+    "public_host": "https://vault.example.org",
+    "mail_from": "vault@example.org",
+    "mail_from_name": "Alex Example",
+    "mail_signature": "Alex",
+    "admin_copy_email": "vault-admin@example.org",
+    "contact_name": "Alex",
+    "footer_note": "made with ♥ at Example University"
+}

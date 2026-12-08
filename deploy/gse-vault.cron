@@ -1,0 +1,2 @@
+# GSE Vault housekeeping - copy to /etc/cron.d/gse-vault (owned by root, mode 644)
+*/5 * * * * www-data /usr/bin/php /home/gse-vault/app/bin/cron.php >> /home/gse-vault/data/cron.log 2>&1
