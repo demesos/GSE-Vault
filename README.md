@@ -4,9 +4,6 @@ A quick self-hosting system for games and other HTML productions when itch.io wo
 
 Made for small releases, e.g. for [OHGJ](https://onehourgamejam.com/) or [Jam de la loose](https://jamdelaloose.fr/?page=main), and for events in the [Game Studies and Engineering (GSE) master](https://www.aau.at/en/studien/master-game-studies-and-engineering/) at Uni Klagenfurt. Plain PHP, files only: no database, no build step.
 
-![User view](docs/images/userview.png)
-![Admin view](docs/images/adminview.png)
-
 ## Features
 
 - **Uploads:** drop a single `.html` file or a `.zip` (up to 25 MB, 100 MB unpacked, 1000 files). ZIPs are checked for path traversal, symlinks, server-side code and zip bombs.
@@ -18,6 +15,12 @@ Made for small releases, e.g. for [OHGJ](https://onehourgamejam.com/) or [Jam de
 - **Admin area:** user management (roles, quota, suspend, delete), storage overview charts, manual and scheduled backups.
 - **Personal emails:** invitations, password resets, email changes and role changes are sent as friendly plain-text mails signed by a real person.
 - **Sandboxing:** productions are served with `Content-Security-Policy: sandbox`, so their scripts run in an opaque origin and can't read the vault's cookies or call its API.
+
+### User view
+<img src="docs/images/userview.png" alt="User view" width="70%">
+
+### Admin View
+<img src="docs/images/adminview.png" alt="Admin view" width="70%">
 
 ## Requirements
 
